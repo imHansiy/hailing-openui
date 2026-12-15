@@ -4,6 +4,17 @@
 
 **Hailing OpenUI** brings interactive [OpenUI](https://github.com/thesysdev/openui) cards to Hermes Webapp. It includes a Chinese intent hook, a prebuilt renderer and four local demos. No separate OpenUI Cloud account is required.
 
+## 效果截图
+
+这三张卡片来自插件内置示例。你可以对比两周的外卖开销、勾选已买的食材，或切换日期查看周末行程。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/overview-dark.png">
+  <img src="docs/screenshots/overview.png" alt="两周外卖开销折线图、已勾选番茄和鸡蛋的购物清单，以及周日的骑行和喝茶安排" width="100%">
+</picture>
+
+[查看用电试算前后对比](#用电试算) · [安装插件](#安装)
+
 ## 安装
 
 在运行 Hermes 的机器上执行以下命令。仓库已经包含编译好的渲染器，使用时无需安装 Node.js 依赖。
@@ -28,7 +39,16 @@ hermes plugins enable hailing-openui --no-allow-tool-override
 | 开销趋势 | 这周一到周五的午餐花费是 18、25、22、16、30 元，看看趋势。 | 在图表与明细之间切换 |
 | 旅行安排 | 周末去成都玩两天，怎么安排行程？ | 按天切换行程标签 |
 
-按上面的用电条件，6 小时对应每月 170.64 元，调到 4 小时后为 113.76 元。计算采用固定单价，默认各设备使用相同的时长并按额定功率运行。分时电价、温控和待机耗电会影响实际账单。
+### 用电试算
+
+把滑块从每天 **6 小时** 调到 **4 小时**，30 天的预估电费从 **170.64 元** 降到 **113.76 元**。下方的设备明细也会同步更新。
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/electricity-dark.png">
+  <img src="docs/screenshots/electricity.png" alt="取暖器和暖脚垫用电试算对比，左图每天使用 6 小时，右图每天使用 4 小时" width="100%">
+</picture>
+
+计算采用固定单价，默认各设备使用相同的时长并按额定功率运行。分时电价、温控和待机耗电会影响实际账单。
 
 ## 工作方式和限制
 
