@@ -1,0 +1,10 @@
+html,body{margin:0;padding:0;background:transparent;color:var(--openui-text-neutral-primary);font:14px/1.5 system-ui,"PingFang SC","Microsoft YaHei",sans-serif;overflow-x:hidden}
+#app{padding:2px;overflow-wrap:anywhere}
+#app .openui-card{border-radius:16px;box-shadow:none;max-width:100%;padding:16px;background:var(--openui-foreground);border:1px solid var(--openui-stroke-default,#94a3b842)}
+#app .openui-card *{font-family:inherit}
+#app :is(footer,.draft){display:flex;align-items:center;gap:14px;padding:10px 16px;font-size:13px}
+#app progress{accent-color:#4283ce;height:8px;flex:1}
+#app .result{margin-top:8px;overflow:auto}
+#app .draft button{margin-left:auto;border:none;border-radius:9px;color:white;background:#2563a5;flex-shrink:0;padding:7px 12px;cursor:pointer}
+@media(max-width:440px){#app .openui-card{padding:12px;gap:12px}}
+#app .openui-slider-root{overflow:clip;overflow-clip-margin:6px}

@@ -1,0 +1,1 @@
+{"name":"hailing-openui","private":true,"version":"1.0.2","type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"@openuidev/react-ui":"0.20.5","@openuidev/react-headless":"0.20.5","@openuidev/react-lang":"^1.2.0","react":"19.2.4","react-dom":"19.2.4","zod":"^4.3.0","zustand":"^4.5.5"},"devDependencies":{"esbuild":"0.27.3"}}

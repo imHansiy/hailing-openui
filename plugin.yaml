@@ -1,0 +1,7 @@
+manifest_version: 2
+name: hailing-openui
+version: "1.0.2"
+description: 海灵 OpenUI · 中文生活场景的可交互卡片，支持勾选、图表、用电费用试算和日程。
+author: Hailing
+tags: [desktop, generative-ui, openui]
+provides_hooks: [pre_llm_call]
